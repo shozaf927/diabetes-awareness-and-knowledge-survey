@@ -1,1 +1,63 @@
-<!doctype html><nhtml>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Aggregate dashboard for a 41-respondent Diabetes Awareness and Knowledge Survey.">
+<title>Diabetes Awareness & Knowledge Survey</title>
+<style>
+:root{--navy:#17243d;--blue:#3868df;--teal:#159b8b;--muted:#69758a;--line:#e7ebf2;--bg:#f5f7fb;--card:#fff}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--navy);font:15px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif}.wrap{max-width:1200px;margin:auto;padding:30px 22px 55px}
+header{display:flex;justify-content:space-between;gap:20px;align-items:flex-start;margin-bottom:25px}.eyebrow{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--blue);font-weight:800}h1{font-size:clamp(26px,4vw,38px);line-height:1.12;letter-spacing:-.04em;margin:8px 0}.intro{color:var(--muted);max-width:760px}.btn{border:0;background:var(--navy);color:white;border-radius:10px;padding:11px 15px;font-weight:700;cursor:pointer}
+.kpis{display:grid;grid-template-columns:repeat(5,1fr);gap:13px}.card,.kpi{background:var(--card);border:1px solid var(--line);border-radius:15px;box-shadow:0 7px 25px #1c2c4a08}.kpi{padding:17px}.value{font-size:32px;font-weight:850;letter-spacing:-.04em}.label{color:var(--muted);font-size:13px;font-weight:650}.section{margin-top:30px}.section h2{font-size:13px;text-transform:uppercase;letter-spacing:.13em;margin:0 0 13px}.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.card{padding:19px;min-width:0}.card h3{font-size:15px;margin:0 0 16px}.bars{display:grid;gap:12px}.bar{display:grid;grid-template-columns:minmax(125px,1.1fr) 2fr 38px;gap:9px;align-items:center;font-size:12px}.track{height:9px;border-radius:20px;background:#edf0f6;overflow:hidden}.fill{height:100%;border-radius:20px;background:linear-gradient(90deg,var(--blue),var(--teal))}.pct{text-align:right;font-weight:800}.insights{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.insight{background:white;border:1px solid var(--line);border-left:4px solid var(--blue);border-radius:12px;padding:15px}.insight:nth-child(2){border-left-color:var(--teal)}.insight:nth-child(3){border-left-color:#e39b28}.insight:nth-child(4){border-left-color:#d65b7b}.insight b{display:block;margin-bottom:4px}.insight p{margin:0;color:var(--muted);font-size:13px}.notice{margin-top:22px;padding:15px 17px;border-radius:12px;background:#fff8e8;border:1px solid #f0dfb5;color:#70551b;font-size:12px}.foot{color:#8993a5;font-size:11px;margin-top:25px}
+@media(max-width:850px){.kpis{grid-template-columns:repeat(3,1fr)}}@media(max-width:600px){.wrap{padding:20px 13px}.kpis{grid-template-columns:repeat(2,1fr);gap:9px}.kpi{padding:13px}.value{font-size:27px}.grid,.insights{grid-template-columns:1fr}header{display:block}.btn{margin-top:14px}.card{padding:15px}.bar{grid-template-columns:115px 1fr 34px;gap:7px}}@media print{body{background:white}.wrap{max-width:none;padding:0}.btn{display:none}.card,.kpi{box-shadow:none;break-inside:avoid}}
+</style></head>
+<body><main class="wrap">
+<header><div><div class="eyebrow">Community health research · Maharashtra, India</div><h1>Diabetes Awareness &amp; Knowledge Survey</h1><p class="intro">A descriptive snapshot of awareness, screening behaviour, lifestyle and reported access to diabetes care among 41 respondents in the Aurangabad region.</p><p class="intro" style="font-size:12px">Survey period stated in the source summary: 31 July – August 2026 · Aggregate figures only</p></div><button class="btn" onclick="window.print()">Print / Save PDF</button></header>
+<div class="kpis">
+<div class="kpi"><div class="value">41</div><div class="label">Total respondents</div></div>
+<div class="kpi"><div class="value">63%</div><div class="label">Reported diagnosed (26 people)</div></div>
+<div class="kpi"><div class="value">27%</div><div class="label">Never tested (11 people)</div></div>
+<div class="kpi"><div class="value">29%</div><div class="label">Know diabetes can be symptom-free</div></div>
+<div class="kpi"><div class="value">61%</div><div class="label">Self-rate knowledge good / very good</div></div>
+</div>
+<section class="section"><h2>Diagnosis &amp; screening</h2><div class="grid">
+<div class="card"><h3>Reported diabetes status</h3><div class="bars" data-bars="Type 2|34,Type 1|29,No|27,Not sure|10"></div></div>
+<div class="card"><h3>When respondents last tested blood sugar</h3><div class="bars" data-bars="Within last 6 months|27,1–3 years ago|27,Over 3 years ago|20,Never tested|27"></div></div>
+<div class="card"><h3>Family history</h3><div class="bars" data-bars="Yes|39,No|46,Don't know|15"></div></div>
+<div class="card"><h3>Testing frequency</h3><div class="bars" data-bars="Every 6 months|24,Once a year|20,Every 2–3 years|17,Only when sick|20,Never|20"></div></div>
+</div></section>
+<section class="section"><h2>Knowledge &amp; awareness</h2><div class="grid">
+<div class="card"><h3>Symptoms recognised</h3><div class="bars" data-bars="Frequent urination|63,Slow-healing wounds|59,Increased hunger|54,Extreme fatigue|51,Excessive thirst|49,Weight loss|41,Frequent infections|41,Numbness|39,Blurred vision|32"></div></div>
+<div class="card"><h3>Risk factors recognised</h3><div class="bars" data-bars="Family history|71,Physical inactivity|66,Too much sugar|63,High blood pressure|63,Stress|56,Overweight / obese|46,Smoking|44"></div></div>
+<div class="card"><h3>Can diabetes be symptom-free?</h3><div class="bars" data-bars="Yes (correct)|29,No|32,Not sure|39"></div></div>
+<div class="card"><h3>Self-rated knowledge</h3><div class="bars" data-bars="Very good|12,Good|49,Fair|22,Poor|5,Very poor|12"></div></div>
+</div></section>
+<section class="section"><h2>Lifestyle &amp; health profile</h2><div class="grid">
+<div class="card"><h3>Moderate physical activity</h3><div class="bars" data-bars="Daily|7,3–5 times/week|24,1–2 times/week|37,Rarely|17,Never|15"></div></div>
+<div class="card"><h3>Overall diet</h3><div class="bars" data-bars="Very healthy|22,Moderate|39,Unhealthy|32,Very unhealthy|7"></div></div>
+<div class="card"><h3>Willingness to change lifestyle</h3><div class="bars" data-bars="Yes, definitely|41,If doctor advises|32,Maybe|24,No|2"></div></div>
+<div class="card"><h3>Reported existing health conditions</h3><div class="bars" data-bars="High cholesterol|61,High blood pressure|51,Obesity (BMI>25)|37,Heart disease|34,Kidney issues|7,None|34"></div></div>
+</div></section>
+<section class="section"><h2>Barriers &amp; information channels</h2><div class="grid">
+<div class="card"><h3>Barriers to screening</h3><div class="bars" data-bars="Fear of diagnosis|56,Too expensive|51,No time|51,Don't know where|51,No symptoms|44,Doctor never advised|29,No barriers|24"></div></div>
+<div class="card"><h3>Barriers to care in community</h3><div class="bars" data-bars="Distance|56,Cost|49,Poor quality|44,Lack of awareness|44,Long waits|39,Lack of doctors|17,No medicines|10,Stigma|2"></div></div>
+<div class="card"><h3>Sources of diabetes information</h3><div class="bars" data-bars="Internet / Google|71,Family / friends|68,Doctor|66,Social media|51,Health camps|27,Television|27,Newspapers|17"></div></div>
+</div></section>
+<section class="section"><h2>Diabetes management responses</h2><div class="grid">
+<div class="card"><h3>Treatment reported</h3><div class="bars" data-bars="Other tablets|59,Insulin injections|49,Metformin|44,Lifestyle only|34,GLP-1 injections|22"></div></div>
+<div class="card"><h3>Management challenges</h3><div class="bars" data-bars="Diet restrictions|71,Exercise|68,Regular monitoring|51,Side effects|49,Insulin injections|44,Doctor visits|41,Medication cost|27"></div></div>
+<div class="card"><h3>Complications reported</h3><div class="bars" data-bars="Kidney problems|56,Foot ulcers|49,Heart disease|49,Nerve problems|29,Eye problems|22,None|27,Not sure|24"></div></div>
+<div class="card"><h3>Blood sugar monitoring</h3><div class="bars" data-bars="Multiple times daily|12,Once daily|10,Few times/week|27,Once a month|15,At doctor visits|24,Never|12"></div></div>
+</div></section>
+<section class="section"><h2>Key findings highlighted in the report</h2><div class="insights">
+<div class="insight"><b>Confidence vs. knowledge gap</b><p>61% rate their knowledge good or very good, while 29% know diabetes can be symptom-free; 39% are unsure.</p></div>
+<div class="insight"><b>Rural testing gap</b><p>6 of 9 rural respondents (67%) reportedly have never been tested; none were tested in the last 6 months. Urban: 5 of 21 (24%).</p></div>
+<div class="insight"><b>Fear and access barriers</b><p>Fear of diagnosis (56%) is the leading screening barrier. Cost, time and not knowing where to test were each reported by 51%.</p></div>
+<div class="insight"><b>Distance to care</b><p>Distance to healthcare (56%) is the most reported community care barrier, followed by cost (49%).</p></div>
+</div></section>
+<div class="notice"><b>Important limitations:</b> Small sample (n=41); descriptive results should not be generalised to the wider population. Multi-select responses may total over 100%. The source summary indicates that diabetes-management questions were answered by all 41 respondents, including participants reporting no diagnosis or unsure status; interpret these panels cautiously. Percentages are transcribed from the supplied summary and should be checked against the original response export before formal publication. This site contains aggregate figures only, not patient names, phone numbers or individual records.</div>
+<div class="foot">Diabetes Awareness &amp; Knowledge Survey · Aurangabad region, Maharashtra · Aggregate research dashboard · n=41</div>
+</main>
+<script>
+document.querySelectorAll('[data-bars]').forEach(el=>{const items=el.dataset.bars.split(',').map(s=>{const i=s.lastIndexOf('|');return [s.slice(0,i),Number(s.slice(i+1))]});el.innerHTML=items.map(([name,val])=>'<div class="bar"><span>'+name+'</span><div class="track"><div class="fill" style="width:'+Math.max(0,Math.min(100,val))+'%"></div></div><b class="pct">'+val+'%</b></div>').join('')});
+</script></body></html>
